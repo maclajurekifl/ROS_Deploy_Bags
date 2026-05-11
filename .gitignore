@@ -1,0 +1,11 @@
+*.db3
+*.db3-journal
+*.bag
+*.pcap
+
+.vscode/
+.cursor/
+__pycache__/
+*.pyc
+*.swp
+.DS_Store
